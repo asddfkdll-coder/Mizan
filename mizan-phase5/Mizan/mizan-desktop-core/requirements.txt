@@ -1,0 +1,5 @@
+# requirements placeholder for CI
+fastapi
+uvicorn
+pydantic
+pytest
